@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="search_view" type="id" />
+    <item name="recycler_terms" type="id" />
+    <item name="text_results_count" type="id" />
+    <item name="empty_state" type="id" />
+    <item name="initial_state" type="id" />
+    <item name="progress_bar" type="id" />
+    <item name="search_card" type="id" />
+</resources>

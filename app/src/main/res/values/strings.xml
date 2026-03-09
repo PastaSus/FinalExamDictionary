@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">IT Dictionary</string>
+    <string name="app_title">IT Dictionary</string>
+    <string name="app_tagline">Your Tech Knowledge Companion</string>
+    <string name="search_hint">Search 300+ IT terms...</string>
+    <string name="no_results">No terms found</string>
+    <string name="try_different_search">Try a different search term</string>
+    <string name="start_typing">Type to search IT terms</string>
+    <string name="results_count">%1$d results found</string>
+    <string name="category_label">Category: %1$s</string>
+    <string name="read_more">Read more</string>
+    <string name="show_less">Show less</string>
+    <string name="copy">Copy</string>
+    <string name="share">Share</string>
+    <string name="copy_definition">Copy definition</string>
+    <string name="definition_copied">Definition copied to clipboard</string>
+    <string name="all_categories">All</string>
+    <string name="importing_data">Importing dictionary...</string>
+    <string name="import_progress">Importing... %1$d%%</string>
+    <string name="speak">Speak pronunciation</string>
+    <string name="phonetic">Phonetic: %1$s</string>
+    <string name="tts_error">Text-to-speech not available</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="toggle_theme">Toggle Dark Mode</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="light_mode">Light Mode</string>
+</resources>

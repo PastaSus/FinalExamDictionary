@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,60m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0" />
+
+    <!-- Book Icon -->
+    <path
+        android:fillColor="#6200EE"
+        android:pathData="M35,35 L35,85 L55,85 L55,35 Z" />
+    <path
+        android:fillColor="#3700B3"
+        android:pathData="M55,35 L55,85 L75,85 L75,35 Z" />
+
+    <!-- Code Brackets </> -->
+    <path
+        android:fillColor="#03DAC5"
+        android:pathData="M45,50 L40,60 L45,70"
+        android:strokeColor="#03DAC5"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+    
+    <path
+        android:fillColor="#03DAC5"
+        android:pathData="M65,50 L70,60 L65,70"
+        android:strokeColor="#03DAC5"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+
+    <!-- Slash / -->
+    <path
+        android:fillColor="#03DAC5"
+        android:pathData="M58,50 L52,70"
+        android:strokeColor="#03DAC5"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+
+    <!-- Dictionary lines (representing text) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,42 L52,42"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,48 L48,48"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2" />
+
+</vector>

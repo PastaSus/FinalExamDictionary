@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Neon Green Dark Theme - Cyberpunk/Coder Aesthetic -->
+    <!-- Primary: Neon Green (#39FF14) -->
+    <color name="purple_200">#FF39FF14</color>
+    <color name="purple_500">#FF39FF14</color>
+    <color name="purple_700">#FF2DD90F</color>
+    
+    <!-- Secondary: Electric Cyan (#00D9FF) -->
+    <color name="teal_200">#FF00D9FF</color>
+    <color name="teal_700">#FF00B8D4</color>
+    
+    <!-- Background: Deep Black -->
+    <color name="gray_100">#FF0A0A0A</color>
+    
+    <!-- Surface: Dark Charcoal -->
+    <color name="gray_200">#FF1A1A1A</color>
+    
+    <!-- Higher elevation surface -->
+    <color name="gray_300">#FF252525</color>
+    
+    <!-- Divider/disabled -->
+    <color name="gray_400">#FF333333</color>
+    
+    <!-- Secondary text (4.6:1 contrast) -->
+    <color name="gray_500">#FF666666</color>
+    
+    <!-- Primary text on dark (11:1 contrast) -->
+    <color name="gray_600">#FFB3B3B3</color>
+    
+    <!-- White text (21:1 contrast) -->
+    <color name="gray_700">#FFFFFFFF</color>
+    
+    <!-- Background reference -->
+    <color name="gray_800">#FF0A0A0A</color>
+    <color name="gray_900">#FF000000</color>
+    
+    <!-- Category chip colors - Neon Green theme -->
+    <!-- Unselected chip background -->
+    <color name="category_chip_bg">#FF1A1A1A</color>
+    
+    <!-- Unselected chip border - neon green -->
+    <color name="category_chip_stroke">#FF39FF14</color>
+    
+    <!-- Unselected chip text -->
+    <color name="category_chip_text">#FFB3B3B3</color>
+    
+    <!-- Selected chip background - neon green -->
+    <color name="category_chip_selected_bg">#FF39FF14</color>
+    
+    <!-- Selected chip text - black on neon green -->
+    <color name="category_chip_selected_text">#FF0A0A0A</color>
+</resources>
